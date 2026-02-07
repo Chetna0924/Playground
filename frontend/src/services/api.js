@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://playground-8x29.onrender.com/api";
 
 export const getProfile = async () => {
   return await axios.get(`${API_URL}/profile`);
